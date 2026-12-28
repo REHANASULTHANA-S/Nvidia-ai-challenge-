@@ -1,0 +1,333 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "PGHOW503GxDA",
+        "outputId": "2b367858-8249-4f1c-9e14-5903d30a7773"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your name: Rehana\n",
+            "Enter your age: 19\n",
+            "Name: Rehana\n",
+            "Age: 19\n"
+          ]
+        }
+      ],
+      "source": [
+        "name = input(\"Enter your name: \")\n",
+        "age = int(input(\"Enter your age: \"))\n",
+        "\n",
+        "print(\"Name:\", name)\n",
+        "print(\"Age:\", age)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"Rehana\"\n",
+        "age = 19\n",
+        "mark = 85.5\n",
+        "is_student = True\n",
+        "\n",
+        "print(type(name))\n",
+        "print(type(age))\n",
+        "print(type(mark))\n",
+        "print(type(is_student))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "4s5F5BDQHE_z",
+        "outputId": "b16963f0-efb6-4e81-fc0c-b827f8d110f8"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "<class 'str'>\n",
+            "<class 'int'>\n",
+            "<class 'float'>\n",
+            "<class 'bool'>\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = 20\n",
+        "b = 10\n",
+        "\n",
+        "print(\"Addition:\", a + b)\n",
+        "print(\"Subtraction:\", a - b)\n",
+        "print(\"Multiplication:\", a * b)\n",
+        "print(\"Division:\", a / b)\n",
+        "print(\"Modulus:\", a % b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QRw_RQW6HVHc",
+        "outputId": "3a7196d7-8bae-4a91-c3c8-4daa0e033d53"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Addition: 30\n",
+            "Subtraction: 10\n",
+            "Multiplication: 200\n",
+            "Division: 2.0\n",
+            "Modulus: 0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "num = int(input(\"Enter a number: \"))\n",
+        "\n",
+        "if num % 2 == 0:\n",
+        "    print(\"Even number\")\n",
+        "else:\n",
+        "    print(\"Odd number\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hnbqn2JLH0_Z",
+        "outputId": "eb956767-6936-450c-b87b-b14aee7906b4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 77\n",
+            "Odd number\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = 10\n",
+        "b = 25\n",
+        "c = 15\n",
+        "\n",
+        "if a >= b and a >= c:\n",
+        "    print(\"Largest:\", a)\n",
+        "elif b >= a and b >= c:\n",
+        "    print(\"Largest:\", b)\n",
+        "else:\n",
+        "    print(\"Largest:\", c)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "LrfSCjH1H_WV",
+        "outputId": "86ce4d37-a532-46ab-8a42-ffdc9cabf1b3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Largest: 25\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks = [78, 85, 92, 67, 88]\n",
+        "\n",
+        "print(\"Marks:\", marks)\n",
+        "print(\"First mark:\", marks[0])\n",
+        "print(\"Total marks:\", len(marks))\n",
+        "print(\"Highest mark:\", max(marks))\n",
+        "print(\"Lowest mark:\", min(marks))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "L_zArp36IFdS",
+        "outputId": "26b3a89c-1496-44d6-b41a-570cb7e1ae1d"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Marks: [78, 85, 92, 67, 88]\n",
+            "First mark: 78\n",
+            "Total marks: 5\n",
+            "Highest mark: 92\n",
+            "Lowest mark: 67\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks = [78, 85, 92, 67, 88]\n",
+        "\n",
+        "total = sum(marks)\n",
+        "average = total / len(marks)\n",
+        "\n",
+        "print(\"Total:\", total)\n",
+        "print(\"Average:\", average)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KonS7DYEIIEt",
+        "outputId": "81701298-48be-420a-821f-707e35055bab"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total: 410\n",
+            "Average: 82.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "student = {\n",
+        "    \"name\": \"Rehana\",\n",
+        "    \"age\": 19,\n",
+        "    \"department\": \"CSE\"\n",
+        "}\n",
+        "\n",
+        "print(\"Name:\", student[\"name\"])\n",
+        "print(\"Age:\", student[\"age\"])\n",
+        "print(\"Department:\", student[\"department\"])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "3T9H8GU6IKxj",
+        "outputId": "6d8ca7b7-a0af-4476-86a3-e7ab70764fb4"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Name: Rehana\n",
+            "Age: 19\n",
+            "Department: CSE\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "data = [10, 20, None, 40, None, 60]\n",
+        "\n",
+        "missing = 0\n",
+        "\n",
+        "for value in data:\n",
+        "    if value is None:\n",
+        "        missing += 1\n",
+        "\n",
+        "print(\"Missing values:\", missing)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Bkmn7walIMvg",
+        "outputId": "06a04242-d4cf-406a-ba0c-56111668a5e7"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Missing values: 2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numbers = [10, 20, 10, 30, 20, 40, 50]\n",
+        "\n",
+        "unique_numbers = list(set(numbers))\n",
+        "\n",
+        "print(\"Original:\", numbers)\n",
+        "print(\"Without duplicates:\", sorted(unique_numbers))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "7TtgGuSDIRzY",
+        "outputId": "89536eb5-43d3-489c-d31f-1332e9cac947"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Original: [10, 20, 10, 30, 20, 40, 50]\n",
+            "Without duplicates: [10, 20, 30, 40, 50]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
